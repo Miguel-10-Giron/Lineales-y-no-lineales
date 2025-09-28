@@ -27,3 +27,4 @@ public class Lineales {
     }
 }// Compare this snippet from Datos-no-lineales.java:
 // public class Datos-no-lineales {git --version
+// Código subido por José para ejemplo de estructuras lineales

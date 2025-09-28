@@ -26,4 +26,4 @@ public class Lineales {
         System.out.println("Stack: " + pila);
     }
 }// Compare this snippet from Datos-no-lineales.java:
-// public class Datos-no-lineales {
+// public class Datos-no-lineales {git --version
